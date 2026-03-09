@@ -1,0 +1,29 @@
+/* App.css - Mínimo necessário */
+:root {
+  --primary: #0056b3;       /* Azul Moderno */
+  --secondary: #1a1a1a;     /* Cinza Quase Preto */
+  --accent: #00d4ff;        /* Azul Vibrante para detalhes */
+  --bg-body: #fdfdfd;       /* Branco "sujo" para não cansar a vista */
+  --text-main: #333333;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: sans-serif; 
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+}
+.content { 
+  flex: 1; 
+} /* Isso resolve o problema do Footer "voando" */
