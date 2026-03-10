@@ -1,47 +1,26 @@
-import './Empresa.css';
+import "../styles/style.css"
 
-const Empresa = () => {
-  return (
-    <div className="empresa-container">
-      <header className="empresa-header">
-        <h1>Sobre a TechSolutions</h1>
-      </header>
+function Empresa(){
+  return(
+    <div className="container">
+      <h1>Sobre a Empresa</h1>
+      <img src="https://picsum.photos/800/300"/>
+      <p>
+        Nossa empresa foi criada com o objetivo de oferecer soluções modernas e eficientes para o mercado digital. 
+        Trabalhamos com tecnologias inovadoras e uma equipe especializada em desenvolvimento web e mobile. Nosso 
+        compromisso é entregar qualidade, segurança e desempenho em todos os projetos desenvolvidos. Acreditamos 
+        que a tecnologia pode transformar negócios e melhorar a experiência das pessoas. Atuamos em diversos 
+        segmentos do mercado e buscamos sempre a melhoria contínua dos nossos serviços.
+      </p>
 
-      <section className="empresa-content">
-        <div className="section-block">
-          <h2>Nossa História</h2>
-          <p>
-            Fundada em 2015, a TechSolutions nasceu do desejo de simplificar a integração digital 
-            para pequenas e médias empresas. O que começou em uma pequena garagem hoje é uma 
-            operação que atende clientes em todo o território nacional, sempre focada em 
-            performance e inovação constante.
-          </p>
-        </div>
+      <p>
+        Ao longo dos anos conquistamos a confiança de diversos clientes, graças ao nosso comprometimento com prazos, 
+        qualidade e suporte técnico. Nossa missão é desenvolver sistemas modernos que atendam às necessidades atuais 
+        do mercado e preparem nossos clientes para o futuro digital. Valorizamos inovação, criatividade e trabalho em 
+        equipe.
+      </p>
 
-        <div className="section-block">
-          <h2>Missão e Objetivos</h2>
-          <p>
-            Nossa missão é democratizar o acesso à tecnologia de ponta, permitindo que nossos 
-            parceiros foquem no que realmente importa: o crescimento de seus negócios. 
-            Objetivamos ser a principal referência em soluções escaláveis de software até 2030.
-          </p>
-        </div>
-
-        <div className="section-block">
-          <h2>Área de Atuação</h2>
-          <p>
-            Atuamos no desenvolvimento de ecossistemas digitais completos, abrangendo:
-          </p>
-          <ul className="atuacao-list">
-            <li>Desenvolvimento de Software sob medida</li>
-            <li>Consultoria em Transformação Digital</li>
-            <li>Segurança Cibernética e Cloud Computing</li>
-            <li>Integração de Inteligência Artificial para análise de dados</li>
-          </ul>
-        </div>
-      </section>
     </div>
-  );
-};
-
-export default Empresa;
+  )
+}
+export default Empresa
